@@ -208,4 +208,4 @@ A common class applied to all heading elements (h1-h6).
 3. CSS classes are automatically added to the generated HTML
 4. Apply styling using CSS
 
-For detailed usage instructions, see [README.md](./README.md).
+For detailed usage instructions, see [README.md](https://github.com/jiko21/flav-md/README.md).
